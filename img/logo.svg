@@ -1,0 +1,55 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Smart Odonto logo">
+  <title>Smart Odonto</title>
+  <desc>Logo simples para clínica odontológica Smart Odonto com ícone de dente, arco verde e texto em azul pastel e verde.</desc>
+
+  <!-- Ícone: dente -->
+  <path d="M235 87
+           C205 73 168 86 150 121
+           C131 159 145 207 158 249
+           C171 293 178 347 207 350
+           C233 353 235 284 260 284
+           C285 284 287 353 313 350
+           C342 347 350 293 363 249
+           C376 207 390 159 371 121
+           C353 86 316 73 286 87
+           C274 93 263 100 260 101
+           C257 100 247 93 235 87Z"
+        stroke="#8FD3F4"
+        stroke-width="22"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Linha superior do dente -->
+  <path d="M218 106 C240 124 280 124 306 106"
+        stroke="#8FD3F4"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <!-- Arco verde -->
+  <path d="M93 245
+           C183 167 335 149 425 178
+           C382 231 249 275 108 269"
+        stroke="#8BD12F"
+        stroke-width="28"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Texto -->
+  <text x="470" y="190"
+        font-family="Montserrat, Poppins, Arial, sans-serif"
+        font-size="108"
+        font-weight="700"
+        font-style="italic"
+        fill="#8FD3F4">
+    Smart
+  </text>
+
+  <text x="470" y="302"
+        font-family="Montserrat, Poppins, Arial, sans-serif"
+        font-size="94"
+        font-weight="700"
+        font-style="italic"
+        fill="#8BD12F">
+    Odonto
+  </text>
+</svg>

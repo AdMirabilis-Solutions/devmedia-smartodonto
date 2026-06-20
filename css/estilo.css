@@ -1,0 +1,137 @@
+body {
+  margin: 0 auto;
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #333;
+}
+
+div {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  margin: auto;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  color: #619ed7;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+h3 {
+  font-size: 22px;
+}
+
+p {
+  font-size: 16px;
+  padding: 10px 10px;
+  line-height: 1.5;
+}
+
+ul {
+  padding: 0;
+}
+
+.topo {
+  background-color: aliceblue;
+  padding-bottom: 5px;
+}
+
+.logo {
+  width: 350px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  font-size: 18px;
+  margin: 0 10px;
+  padding: 0 10px;
+  color: #619ed7;
+}
+.principal {
+  padding-top: 20px;
+}
+
+.banner {
+  width: 900px;
+  padding-top: 20px;
+}
+
+.imagem-conteudo {
+  width: 400px;
+}
+
+.conteudo {
+  margin: 20ps auto;
+  width: 900px;
+  justify-content: center;
+}
+
+.conteudo p {
+  text-align: justify;
+}
+
+.texto-azul {
+  color: #619ed7;
+}
+
+.destaque {
+  font-weight: bold;
+}
+
+.alt {
+  margin: 10px auto;
+  padding: 10px auto;
+  background-color: #619ed7;
+  color: aliceblue;
+}
+.texto-verde {
+  color: #9fc550;
+}
+
+.list-container {
+  margin: 0 auto;
+  max-width: fit-content;
+  justify-content: center;
+}
+
+.list-container li {
+  text-align: left;
+  line-height: 1.6;
+}
+
+.link {
+  font-size: 16px;
+  background-color: #619ed7;
+  color: white;
+  padding: 5px 15px;
+  line-height: 2;
+  border-radius: 10px;
+}
+
+.link-alt {
+  font-size: 16px;
+  background-color: white;
+  color: #619ed7;
+  padding: 5px 15px;
+  line-height: 2;
+  border-radius: 10px;
+}
+
+.menu {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  max-width: fit-content;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
